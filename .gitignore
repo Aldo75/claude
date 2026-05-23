@@ -1,0 +1,33 @@
+# File locali con credenziali o impostazioni personali
+.claude/settings.local.json
+
+# File di sistema macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dipendenze
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambienti virtuali Python
+.env
+.venv
+venv/
+
+# Log
+*.log
+logs/
+
+# Build
+dist/
+build/
+*.egg-info/
