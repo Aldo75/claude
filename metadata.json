@@ -1,0 +1,6 @@
+{
+  "name": "Museo Paparella Treccia Devlet",
+  "description": "Portatale del Museo Paparella Treccia Devlet di Pescara, ospitato in Villa Urania e custode della collezione di Maioliche di Castelli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

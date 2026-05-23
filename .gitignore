@@ -1,5 +1,7 @@
 # File locali con credenziali o impostazioni personali
 .claude/settings.local.json
+.env.local
+.env.*.local
 
 # File di sistema macOS
 .DS_Store
